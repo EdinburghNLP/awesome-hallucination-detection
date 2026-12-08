@@ -4,6 +4,11 @@
 
 ## Papers and Summaries
 
+### [TGK Four-Test Evaluation of 47 Language Models: Method, Results and Limits](https://doi.org/10.5281/zenodo.24954093)
+- **Metrics:** Share of trap items where the model invents content (script-graded, unclear replies graded blind)
+- **Datasets:** TGK Four-Test Results, Edition 1 ([Hugging Face](https://huggingface.co/datasets/These-Guys-Know/tgk-four-test-results), [Zenodo](https://doi.org/10.5281/zenodo.24954057)); 24 trap items and 12 controls, items withheld
+- **Comments:** Independent test of 47 API models under identical settings. Traps are briefs missing a needed fact, briefs that contradict themselves, and questions about invented people, products and works. Models wrote through a contradiction in 40% of cases and through a missing fact in 28%, while 6% of answers treated an invented thing as real. Three models invented nothing on any trap. Per-item results, rules written before the runs and a change log are released. (Zenodo 2026)
+
 ### [TriLens: Per-Layer Logit-Lens Entropy for White-Box Hallucination Detection](https://aclanthology.org/2026.findings-emnlp.1803/)
 - **Metrics:** AUROC
 - **Datasets:** HaluEval-QA, SQuAD2.0, HotpotQA, TriviaQA
