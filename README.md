@@ -4,6 +4,11 @@
 
 ## Papers and Summaries
 
+### [PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews](https://arxiv.org/abs/2610.21046)
+- **Metrics:** AUROC, cost, latency
+- **Datasets:** ReviewFact (peer-review comments across NLP, machine learning, and the natural sciences)
+- **Comments:** Introduces **ReviewFact**, a benchmark labeling factual errors in human and AI peer-review comments across NLP, machine learning, and the natural sciences, and **PremiseCheck**, a framework where an LLM rewrites each review comment into explicit premises without reading the paper and a lightweight decision model verifies each premise against the paper. When checking each review comment independently, reaches AUROC comparable to GPT-5.5 across all three fields at about half its cost, and on NLP reviews at a quarter of its cost and less than half its latency. ([Code](https://github.com/OpenLAIR/PremiseCheck)) (arXiv 2026)
+
 ### [TriLens: Per-Layer Logit-Lens Entropy for White-Box Hallucination Detection](https://aclanthology.org/2026.findings-emnlp.1803/)
 - **Metrics:** AUROC
 - **Datasets:** HaluEval-QA, SQuAD2.0, HotpotQA, TriviaQA
