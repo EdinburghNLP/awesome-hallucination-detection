@@ -4,6 +4,16 @@
 
 ## Papers and Summaries
 
+### [Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models](https://arxiv.org/abs/2612.12407)
+- **Metrics:** Average Precision (AP), explained variance (pseudo-$`R^2`$)
+- **Datasets:** PopQA
+- **Comments:** Compares Bayesian relevance (whether the premise support the answer) with the conditional probability $P(Y\mid X)$ as a signal for separating correct from incorrect answers. Across 27 LLMs (135M–72B), relevance has higher AP than probability in 26 of 27 models, with the largest gap in smaller models. In larger LLMs, probability reflects more of the relevance dimension, but only part of it: relevance adds information beyond probability in every model tested, up to 72B. Limited to short, templated factual prompts. ([Code](https://github.com/carlomarxdk/argument-strength-at-scale) and [Project page](https://savcisens.com/argstr/)) (arXiv 2026)
+
+### [The Trilemma of Truth in Large Language Models](https://aclanthology.org/2026.emnlp-main.7/)
+- **Metrics:** Matthews correlation coefficient (MCC), normalized interaction effect
+- **Datasets:** True/false/neither statements across three domains: city–country, medicine–disease, word definitions ([HF](https://huggingface.co/datasets/carlomarxdk/trilemma-of-truth))
+- **Comments:** Introduces `sAwMIL` (Sparse-Aware Multiple-Instance Learning), a multiclass-representation probe. It combines multiple-instance learning with conformal prediction to classify statements as true, false, or neither. Across 16 open-source LLMs (base and instruct variants), shows that common probing methods fail to give a reliable, transferable veracity direction, and that LLMs encode a distinct third "neither" signal. ([Code](https://github.com/carlomarxdk/trilemma-of-truth)) (EMNLP 2026)
+
 ### [PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews](https://arxiv.org/abs/2610.21046)
 - **Metrics:** AUROC, cost, latency
 - **Datasets:** ReviewFact (peer-review comments across NLP, machine learning, and the natural sciences)
