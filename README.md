@@ -4,6 +4,11 @@
 
 ## Papers and Summaries
 
+### [ConfidenceBench: Evaluating Confidence Calibration in Large Language Models](https://arxiv.org/abs/2607.20526)
+- **Metrics:** Brier score, accuracy
+- **Datasets:** ConfidenceBench (200 private multiple-choice questions: spatial reasoning, high-precision mathematics, word lookup, unknowable questions)
+- **Comments:** Tests whether LLMs know when they are likely to be wrong. Models give an answer plus a verbalized confidence (no logit access needed, so it works for closed models), scored with the Brier score. Across 15 frontier LLMs, accuracy and calibration diverge: the most accurate model is not the best calibrated, and several models score worse than a calibrated-random baseline. EIML workshop @ ICML 2026. [Leaderboard](https://confidencebench.com) · [Code](https://github.com/mattffc/confidencebench).
+
 ### [Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models](https://arxiv.org/abs/2612.12407)
 - **Metrics:** Average Precision (AP), explained variance (pseudo-$`R^2`$)
 - **Datasets:** PopQA
