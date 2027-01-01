@@ -767,6 +767,7 @@ This framework consists of three components: Self-Evaluation, Internal Consisten
 - [TofuEval: Evaluating Hallucinations of LLMs on Topic-Focused Dialogue Summarization](https://arxiv.org/abs/2402.13249)
 - [UQLM: Uncertainty Quantification for Language Models](https://github.com/cvs-health/uqlm)
 - [LongTracer](https://github.com/ENDEVSOLS/LongTracer) - Open-source RAG hallucination detection SDK. Verifies LLM claims against source documents using hybrid STS + NLI, with pluggable backends and LangChain/LlamaIndex/Haystack adapters.
+- [citecheck](https://github.com/eugenelim9/citecheck) - Deterministic check that each quoted excerpt in an LLM answer appears on the web page it cites (supported / unsupported / unverifiable / unreachable). No model in the loop; CLI and MCP server, MIT. Detects fabricated or misattributed quotes, not false claims.
 
 
 ## Open Source Models for Measuring Hallucinations
